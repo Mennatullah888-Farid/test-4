@@ -1,0 +1,263 @@
+*{
+    padding: 0;
+    border: 0;
+    margin: 0;
+}
+.home{
+    width: 100%;
+    height: 100vh;
+    background-image: url(0842164dd2d3c24fcde078cddfec2bd4.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.nav{
+    width: 100%;
+    height: 60px;
+    background-color: rgba(38, 151, 164, 0);
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+}
+.definition{
+    width: auto;
+    height:60px ;
+    background-color: rgba(129, 21, 21, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.definition h1{
+    font-size: 40px;
+    font-weight: 600;
+    font-family: "Noto Serif", serif;
+    color: blanchedalmond ;
+    
+
+}
+.links{
+    height: 60px;
+    width: 40%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(255, 0, 0, 0);
+
+}
+.links a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(248, 248, 248);
+}
+.linkText{
+    width: 110px;
+    height: 50px;
+    background-color: rgba(172, 255, 47, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:  rgb(20, 106, 106) 3px solid;
+    transition-duration: 0.5s;
+}
+.linkText:hover{
+    width: 110px;
+    height: 50px;
+    background-color:whitesmoke ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:  rgb(20, 106, 106) 3px solid;
+}
+.linkText:hover a{
+    color:rgb(20, 106, 106) ;
+   
+}
+.content{
+    width: 100%;
+    height: 80vh;
+    background-color: rgba(0, 0, 255, 0);
+}
+.features{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    text-align: center;
+}
+.card{
+    width: 30%;
+    height: 75px;
+    font-size: 18px;
+    background-color: blanchedalmond;
+    color: rgb(20, 106, 106);
+    font-weight: 700;
+    padding: 20px;
+    border-radius: 50px;
+}
+.card:hover{
+    width: 30%;
+    height: 75px;
+    background-color: rgba(255, 235, 205, 0);
+    color: rgb(20, 106, 106);
+    font-weight: 700;
+    padding: 20px;
+}
+.about{ color:rgb(169, 246, 242) ; font-weight: 700;background-color: rgba(163, 40, 40, 0.479); width: 400px;}
+.foot{
+    text-align: right;
+    padding: 20px;
+    color: black;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background-image: url(0b91f2f4370cf26f23e44efe7136195c.jpg\ 2.jpg);
+    background-position: center;
+    background-size: cover;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+
+}
+.courses-table{
+    width: 90%;
+    height: 50vh;
+    border-collapse: collapse;
+    background-color:#6e1d1d ;
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    overflow: hidden;
+    justify-content: center;
+    min-width: 600px;
+    overflow-x: auto;
+}
+.courses-table thead {
+    background-color: #3aa189;
+    color: rgb(12, 9, 35);
+}
+.courses-table th, 
+.courses-table td {
+    padding: 15px 20px;
+    text-align: center;
+    border: 1px solid rgba(100, 255, 218, 0.1); /* خطوط رقيقة جداً */
+}
+.courses-table tbody tr:nth-child(even) {
+    background-color: #6e1d1d;
+}
+.courses-table tbody tr:hover {
+    background-color: #233554;
+    transition: 0.3s;
+}
+.my-style{
+    font-size: 50px;
+    font-weight: 700;
+    color: blanchedalmond;
+}
+   
+
+.main-div{
+    width: 100%;
+    height: 100vh;
+    background-image: url(70.jpg);
+    background-position: center;
+    background-size: cover;
+    color: #320808;
+    font-size: 20px;
+    font-weight: 600;
+}
+.main-div h2{
+    color: #1d6955;
+    font-size: 40px;
+    font-weight: 700;
+
+}
+.course-form input,
+.course-form select{
+
+    width: 80%;       /* يملى عرض الفورم بالكامل */
+    padding: 10px 15px;     /* مساحة جوه الخانة عشان الكلام ميبقاش محشور */
+    margin-bottom: 15px; /* مسافة بين كل خانة والتانية */
+    background-color: rgba(5, 38, 34, 0.7); /* خلفية كحلي شفافة */
+    border: 1px solid #233554; /* برواز هادي */
+    color: white;       /* لون الكتابة أبيض */
+    border-radius: 5px; /* حواف ناعمة */
+    font-size: 16px;    
+}
+
+.btn-submit{
+    background-color: #64ffda; /* اللبني الفسفوري */
+    color: #0a192f;            /* كتابة غامقة */
+    padding: 7px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: "Noto Serif", serif; 
+    font-size: 16px;
+    width: 80%;               /* خلي الزرار بعرض الفورم */
+    margin-top: 10px;
+}
+.btn-reset{
+    background-color: transparent; /* خلفية شفافة */
+    color: #8892b0;                /* لون هادي */
+    border: 1px solid #233554;
+    padding: 10px 20px;
+    cursor: pointer;
+    width: 80%;
+    margin-top: 10px;
+    font-family: "Noto Serif", serif; 
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+
+.section-2{
+
+    background-image: url(80.jpg);
+     width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    
+}
+.form-2{
+
+    padding: 40px;
+    width: 90%;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    border-radius: 20px black;
+}
+.form-2 input,
+.form-2 textarea{
+
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    color: white;
+    border-radius: 4px;
+}
+.btn-send{
+
+    background:gray ;
+    color:white ;
+    width: 100%;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+
+
+}
+.form-2 h2{
+    font-size: 30px;
+    font-weight: 700;
+}
+.form-2 p{
+
+    font-size:23px ;
+    font-weight: 500;
+}
